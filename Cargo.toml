@@ -26,7 +26,7 @@ orion-sec = "0.3"
 orion_conf =  { version = "0.4", features = ["toml"]}
 winnow = "0.7"
 derive_more = "2.1"
-wp-connector-api =  "0.7"
+wp-connector-api =  "0.8"
 wp-model-core    =  "0.7"
 
 unicode-segmentation = "1.12"
